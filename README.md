@@ -1,11 +1,11 @@
-### Hi there, I'm Daniel 👋
+### Hi there, I'm Daniel 
 
 > **Software Engineer** specializing in Backend Architecture and High-Performance Systems.  
 > I build scalable engines and tools using **TypeScript** and **Python**.
 
 ---
 
-### 🛠️ Technical Stack
+### Technical Stack
 
 **Core Languages**  ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -19,9 +19,9 @@
 
 ---
 
-### 🔭 Current Focus
+### Current Focus
 
-* **⚡ [NexusStream](https://github.com/Codedharr/nexus-stream):** Developing a high-throughput log ingestion engine capable of real-time analysis using Redis streams and Node.js workers.
+* ** [NexusStream](https://github.com/Codedharr/nexus-stream):** Developing a high-throughput log ingestion engine capable of real-time analysis using Redis streams and Node.js workers.
 ---
 
 <div align="left">
