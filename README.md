@@ -21,7 +21,7 @@
 
 ### Current Focus
 
-* ** [NexusStream](https://github.com/Codedharr/nexus-stream):** Developing a high-throughput log ingestion engine capable of real-time analysis using Redis streams and Node.js workers.
+* **[NexusStream](https://github.com/Codedharr/nexus-stream):** Developing a high-throughput log ingestion engine capable of real-time analysis using Redis streams and Node.js workers.
 ---
 
 <div align="left">
